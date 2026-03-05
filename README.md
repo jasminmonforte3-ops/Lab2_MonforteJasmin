@@ -31,8 +31,9 @@
             taking up Bachelor of Science in Information Technology. I am a 1st
             year student and I am currently in my 2nd semester. I am a
             hardworking and dedicated student who is always willing to learn new
-            things. I am also a good communicator and I am always willing to
-            share my knowledge with others.
+            things.I’m a talkative person, so sometimes I can be a bit annoying.
+             I enjoy playing online games and watching K-dramas,
+             but I can control myself when I know there are important things I need to do.
           </p>
         </article>
       </section>
